@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "tariffs": [
+    {
+      "id": "egypt-residential-working-v0.2",
+      "scheme": "residentialPostpaid",
+      "effectiveFrom": "2026-08-01",
+      "effectiveTo": null,
+      "displayMonthAr": "أغسطس 2026",
+      "minimumRulesVersion": 1,
+      "regimes": [
+        {
+          "id": "up-to-100",
+          "minimumKwh": 0,
+          "maximumKwh": 100,
+          "pricing": "progressive",
+          "bands": [
+            { "tierNumber": 1, "upToKwh": 50, "piastresPerKwh": 68 },
+            { "tierNumber": 2, "upToKwh": 100, "piastresPerKwh": 87 }
+          ]
+        },
+        {
+          "id": "101-to-650",
+          "minimumKwh": 101,
+          "maximumKwh": 650,
+          "pricing": "progressive",
+          "bands": [
+            { "tierNumber": 3, "upToKwh": 200, "piastresPerKwh": 100 },
+            { "tierNumber": 4, "upToKwh": 350, "piastresPerKwh": 173 },
+            { "tierNumber": 5, "upToKwh": 650, "piastresPerKwh": 218 }
+          ]
+        },
+        {
+          "id": "651-to-1000",
+          "minimumKwh": 651,
+          "maximumKwh": 1000,
+          "pricing": "wholeConsumption",
+          "bands": [
+            { "tierNumber": 6, "upToKwh": null, "piastresPerKwh": 235 }
+          ]
+        },
+        {
+          "id": "above-1000",
+          "minimumKwh": 1001,
+          "maximumKwh": null,
+          "pricing": "wholeConsumption",
+          "bands": [
+            { "tierNumber": 7, "upToKwh": null, "piastresPerKwh": 289 }
+          ]
+        }
+      ],
+      "customerServiceFees": [
+        { "upToKwh": 50, "piastres": 300 },
+        { "upToKwh": 100, "piastres": 600 },
+        { "upToKwh": 200, "piastres": 1200 },
+        { "upToKwh": 350, "piastres": 2000 },
+        { "upToKwh": 650, "piastres": 5000 },
+        { "upToKwh": 1000, "piastres": 6000 },
+        { "upToKwh": null, "piastres": 10000 }
+      ]
+    }
+  ]
+}
