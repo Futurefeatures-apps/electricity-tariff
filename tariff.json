@@ -1,6 +1,11 @@
 {
   "schemaVersion": 1,
-  "revision": 1,
+  "revision": 2,
+  "appUpdate": {
+    "mode": "automatic",
+    "minimumBuild": 1,
+    "latestBuild": 1
+  },
   "tariffs": [
     {
       "id": "egypt-residential-working-v0.2",
